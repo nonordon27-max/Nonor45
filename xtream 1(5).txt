@@ -1,0 +1,21 @@
+SERVER: http://vip.erciyesiptv.com:8080
+USERNAME: 5Uvtkm7q5t
+PASSWORD: em2cRWvsRU
+M3U:
+http://vip.erciyesiptv.com:8080/get.php?username=5Uvtkm7q5t&password=em2cRWvsRU&type=m3u_plus
+
+====================================
+
+SERVER: http://vip.erciyesiptv.com:8080
+USERNAME: mehmetpelintr
+PASSWORD: mNvytKWnmJvW
+M3U:
+http://vip.erciyesiptv.com:8080/get.php?username=mehmetpelintr&password=mNvytKWnmJvW&type=m3u_plus
+
+====================================
+
+SERVER: http://vip.erciyesiptv.com:8080
+USERNAME: g4tJmcnB
+PASSWORD: qU52xkJGF4
+M3U:
+http://vip.erciyesiptv.com:8080/get.php?username=g4tJmcnB&password=qU52xkJGF4&type=m3u_plus
